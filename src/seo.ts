@@ -39,25 +39,25 @@ const cennikOfert = (): Wezel => ({
     {
       '@type': 'Offer',
       name: 'Czujka dymu z baterią',
-      itemOffered: { '@type': 'Product', name: 'Autonomiczna czujka dymu' },
+      itemOffered: { '@type': 'Product', name: 'Autonomiczna czujka dymu', alternateName: 'Czujnik dymu' },
       ...cenaOd(cennik.czujkaDymu),
     },
     {
       '@type': 'Offer',
       name: 'Czujka czadu z baterią',
-      itemOffered: { '@type': 'Product', name: 'Autonomiczna czujka tlenku węgla (czadu)' },
+      itemOffered: { '@type': 'Product', name: 'Autonomiczna czujka tlenku węgla (czadu)', alternateName: 'Czujnik czadu' },
       ...cenaOd(cennik.czujkaCzadu),
     },
     {
       '@type': 'Offer',
       name: 'Wizyta z montażem pierwszej czujki',
-      itemOffered: { '@type': 'Service', name: 'Montaż czujek dymu i czadu' },
+      itemOffered: { '@type': 'Service', name: 'Montaż czujek dymu i czadu', alternateName: 'Montaż czujników dymu i czadu' },
       ...cena(cennik.wizyta),
     },
     {
       '@type': 'Offer',
       name: 'Montaż każdej kolejnej czujki',
-      itemOffered: { '@type': 'Service', name: 'Montaż czujek dymu i czadu' },
+      itemOffered: { '@type': 'Service', name: 'Montaż czujek dymu i czadu', alternateName: 'Montaż czujników dymu i czadu' },
       ...cena(cennik.montazKolejna),
     },
     {
@@ -76,7 +76,7 @@ const firmaLokalna = (site: URL | undefined): Wezel => ({
   name: firma.marka,
   url: pelnyAdres(site),
   description:
-    'Sprzedaż i montaż czujek dymu i czadu oraz szkolenia przeciwpożarowe dla mieszkańców, wspólnot i spółdzielni. Prowadzi strażak OSP.',
+    'Sprzedaż i montaż czujek (czujników) dymu i czadu oraz szkolenia przeciwpożarowe dla mieszkańców, wspólnot i spółdzielni. Prowadzi strażak OSP.',
   telephone: firma.telefon,
   email: firma.email,
   image: pelnyAdres(site, 'og.png'),

@@ -61,7 +61,7 @@ const przebieg = [
 
 <Base
   tytul="Szkolenia przeciwpożarowe dla mieszkańców i wspólnot"
-  opis="Praktyczne szkolenia przeciwpożarowe prowadzone przez strażaka OSP: reakcja na alarm czujki, użycie gaśnicy, ewakuacja. Dolnośląskie, lubuskie, wielkopolskie."
+  opis="Szkolenia przeciwpożarowe prowadzone przez strażaka OSP: reakcja na alarm czujnika dymu, użycie gaśnicy, ewakuacja. Dolnośląskie, lubuskie, wielkopolskie."
   schema={szkolenia.map((s) =>
     usluga(Astro.site, {
       nazwa: `Szkolenie przeciwpożarowe ${s.tytul.charAt(0).toLowerCase()}${s.tytul.slice(1)}`,
@@ -84,7 +84,7 @@ const przebieg = [
           {szkolenia.map((s) => <a href={`#${s.id}`}>{s.tytul}</a>)}
         </nav>
       </div>
-      <Photo plik="szkolenie.webp" alt="Szkolenie dla mieszkańców: prezentacja czujki dymu z mikrofonem w ręku" szer={960} wys={1200} pilne />
+      <Photo plik="szkolenie.webp" alt="Szkolenie dla mieszkańców: prezentacja czujnika dymu z mikrofonem w ręku" szer={960} wys={1200} pilne />
     </div>
   </section>
 
@@ -139,7 +139,7 @@ const przebieg = [
       <h2>Ustalmy termin szkolenia</h2>
       <p class="wstep">
         Dojeżdżam do {firma.zasieg.promienKm} km od miejscowości {firma.zasieg.baza}. Szkolenie można połączyć
-        z montażem czujek – wtedy przyjeżdżam raz.
+        z montażem czujników dymu i czadu – wtedy przyjeżdżam raz.
       </p>
       <div class="przyciski">
         <a class="przycisk" href={linkTelefon}>

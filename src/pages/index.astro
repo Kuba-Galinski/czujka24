@@ -33,9 +33,9 @@ const oferta = [
 // Pytania, które ludzie wpisują w wyszukiwarkę. Odpowiedzi trafiają też do danych strukturalnych (FAQPage).
 const faq = [
   {
-    pytanie: 'Czy czujka dymu w mieszkaniu jest obowiązkowa?',
+    pytanie: 'Czy czujnik dymu w mieszkaniu jest obowiązkowy?',
     odpowiedz:
-      'Tak. Nowe mieszkania i domy muszą mieć czujkę dymu od 23 grudnia 2024 r., lokale, w których świadczy się usługi hotelarskie (także najem krótkoterminowy) – od 30 czerwca 2026 r., a wszystkie pozostałe mieszkania i domy – najpóźniej od 1 stycznia 2030 r. Wynika to z rozporządzenia MSWiA z 21 listopada 2024 r.',
+      'Tak. Nowe mieszkania i domy muszą mieć czujkę dymu, czyli czujnik dymu, od 23 grudnia 2024 r., lokale, w których świadczy się usługi hotelarskie (także najem krótkoterminowy) – od 30 czerwca 2026 r., a wszystkie pozostałe mieszkania i domy – najpóźniej od 1 stycznia 2030 r. Wynika to z rozporządzenia MSWiA z 21 listopada 2024 r.',
   },
   {
     pytanie: 'Czujka czy czujnik dymu – czy to to samo?',
@@ -43,12 +43,12 @@ const faq = [
       'Tak. Przepisy i strażacy mówią „autonomiczna czujka dymu”, potocznie mówi się „czujnik dymu” – chodzi o to samo urządzenie. Tak samo czujka czadu to inaczej czujnik tlenku węgla. Czym innym jest czujnik gazu: wykrywa ulatniający się gaz ziemny lub gaz z butli, a nie czad.',
   },
   {
-    pytanie: 'Kiedy potrzebna jest także czujka czadu?',
+    pytanie: 'Kiedy potrzebny jest także czujnik czadu?',
     odpowiedz:
-      'Wszędzie tam, gdzie spala się paliwo stałe, ciekłe lub gazowe: w pomieszczeniu z kotłem gazowym, piecykiem łazienkowym, kominkiem, piecem kaflowym albo kozą. W mieszkaniu ogrzewanym z sieci, z kuchenką elektryczną, wystarcza zwykle sama czujka dymu.',
+      'Czujka czadu jest wymagana wszędzie tam, gdzie spala się paliwo stałe, ciekłe lub gazowe: w pomieszczeniu z kotłem gazowym, piecykiem łazienkowym, kominkiem, piecem kaflowym albo kozą. W mieszkaniu ogrzewanym z sieci, z kuchenką elektryczną, wystarcza zwykle sama czujka dymu.',
   },
   {
-    pytanie: 'Ile kosztuje czujka dymu z montażem?',
+    pytanie: 'Ile kosztuje czujnik dymu z montażem?',
     odpowiedz: `Czujka dymu kosztuje od ${cennik.czujkaDymu} zł, czujka czadu od ${cennik.czujkaCzadu} zł. Wizyta z montażem pierwszej czujki to ${cennik.wizyta} zł, montaż każdej kolejnej – ${cennik.montazKolejna} zł. Dokładną wycenę przygotowuję indywidualnie, bo zależy od modelu czujek, sufitów i dojazdu.`,
     link: { href: 'wycena/', etykieta: 'Policz wycenę w kalkulatorze' },
   },
@@ -71,7 +71,7 @@ const faq = [
 ---
 
 <Base
-  tytul="Czujki dymu i czadu z montażem – Głogów i okolice"
+  tytul="Czujniki dymu i czadu z montażem – Głogów i okolice"
   opis={`Sprzedaż i montaż czujek (czujników) dymu i czadu oraz szkolenia przeciwpożarowe dla mieszkańców i wspólnot. Strażak OSP, dojazd do ${firma.zasieg.promienKm} km od Głogowa i Gaworzyc.`}
   schema={[pytania(faq)]}
 >
@@ -138,8 +138,8 @@ const faq = [
       <div class="sekcja__naglowek">
         <h2>Czujki są już obowiązkowe. Zostały terminy.</h2>
         <p>
-          Od grudnia 2024 roku przepisy wymagają czujek dymu w mieszkaniach i domach oraz czujek czadu wszędzie tam,
-          gdzie spala się gaz, węgiel, drewno lub olej.
+          Od grudnia 2024 roku przepisy wymagają czujek dymu – potocznie: czujników dymu – w mieszkaniach i domach
+          oraz czujek czadu wszędzie tam, gdzie spala się gaz, węgiel, drewno lub olej.
         </p>
       </div>
       <Terminy />
@@ -158,8 +158,8 @@ const faq = [
       <div>
         <h2>Dojeżdżam do {firma.zasieg.promienKm} km od Głogowa</h2>
         <p class="wstep">
-          Bazą są Gaworzyce i Głogów. Montuję i szkolę w województwach dolnośląskim, lubuskim i wielkopolskim – od
-          Zielonej Góry i Leszna po Legnicę i Wrocław.
+          Bazą są Gaworzyce i Głogów. Montuję czujniki dymu i czadu oraz szkolę w województwach dolnośląskim,
+          lubuskim i wielkopolskim – od Zielonej Góry i Leszna po Legnicę i Wrocław.
         </p>
         <p class="zasieg-sekcja__dopisek">
           Twojej miejscowości nie ma na mapie? Zadzwoń. Przy większych zleceniach, na przykład dla całego bloku,
@@ -199,14 +199,14 @@ const faq = [
           <li>Po montażu test każdej czujki i krótka instrukcja dla domowników</li>
         </ul>
       </div>
-      <Photo plik="montaz-sufit.webp" alt="Montaż czujki dymu na suficie w mieszkaniu" szer={960} wys={1200} />
+      <Photo plik="montaz-sufit.webp" alt="Montaż czujnika dymu na suficie w mieszkaniu" szer={960} wys={1200} />
     </div>
   </section>
 
   <section class="sekcja" id="pytania">
     <div class="owijka">
       <div class="sekcja__naglowek">
-        <h2>Najczęstsze pytania o czujki dymu i czadu</h2>
+        <h2>Czujniki dymu i czadu – najczęstsze pytania</h2>
       </div>
       <ul class="pytania">
         {

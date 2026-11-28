@@ -105,13 +105,13 @@ const ochrona = [
   opis="Gdzie i jak zamontować czujkę dymu oraz czujkę tlenku węgla (czadu): miejsce, wysokości, odległości, test i konserwacja. Co robić, gdy zadziała alarm."
   schema={[
     instrukcja({
-      nazwa: 'Jak zamontować czujkę dymu',
+      nazwa: 'Jak zamontować czujnik dymu (czujkę dymu)',
       opis: 'Montaż autonomicznej czujki dymu na suficie: wybór pomieszczeń, miejsce, mocowanie i test.',
       adres: pelnyAdres(Astro.site, 'montaz-czujnikow/#czujka-dymu'),
       kroki: krokiDym,
     }),
     instrukcja({
-      nazwa: 'Jak zamontować czujkę czadu',
+      nazwa: 'Jak zamontować czujnik czadu (czujkę tlenku węgla)',
       opis: 'Montaż czujki tlenku węgla na ścianie: wysokość, odległość od urządzenia grzewczego i uruchomienie.',
       adres: pelnyAdres(Astro.site, 'montaz-czujnikow/#czujka-czadu'),
       kroki: krokiCzad,
@@ -122,7 +122,8 @@ const ochrona = [
     <div class="owijka">
       <h1>Jak zamontować czujniki dymu i czadu</h1>
       <p class="wstep">
-        Czujkę dymu zamontujesz w kwadrans, mając wiertarkę i dwa kołki. Ważniejsze od narzędzi jest miejsce:
+        Czujkę dymu, potocznie nazywaną czujnikiem dymu, zamontujesz w kwadrans, mając wiertarkę i dwa kołki.
+        Ważniejsze od narzędzi jest miejsce:
         źle powieszona czujka zadziała za późno albo będzie alarmować przy każdym gotowaniu.
       </p>
       <nav class="spis" aria-label="Na tej stronie">
@@ -139,7 +140,7 @@ const ochrona = [
   <section class="sekcja sekcja--papier" id="czujka-dymu">
     <div class="owijka">
       <div class="sekcja__naglowek">
-        <h2>Czujka dymu: na suficie, pośrodku</h2>
+        <h2>Gdzie zamontować czujnik dymu: na suficie, pośrodku</h2>
         <p>
           Dym jest gorący, więc idzie prosto do góry i rozlewa się pod sufitem. W narożnikach zostaje poduszka
           nieruchomego powietrza, do której dociera na końcu.
@@ -219,7 +220,7 @@ const ochrona = [
   <section class="sekcja" id="czujka-czadu">
     <div class="owijka">
       <div class="sekcja__naglowek">
-        <h2>Czujka czadu: na ścianie, na wysokości oczu</h2>
+        <h2>Gdzie zamontować czujnik czadu: na ścianie, na wysokości oczu</h2>
         <p>
           Tlenek węgla nie ma zapachu ani koloru i miesza się z powietrzem w całym pomieszczeniu. Dlatego czujki
           czadu nie wiesza się na suficie, tylko tam, gdzie oddychasz.
@@ -298,7 +299,7 @@ const ochrona = [
       <div class="proza">
         <h2>Po montażu: test i konserwacja</h2>
         <p class="wstep">Czujka pracuje sama, ale trzeba jej pilnować. Cała obsługa zajmuje kilka minut w roku.</p>
-        <Photo plik="test-czujki.webp" alt="Dłoń naciskająca przycisk testu na czujce dymu" szer={1200} wys={800} />
+        <Photo plik="test-czujki.webp" alt="Dłoń naciskająca przycisk testu na czujniku dymu" szer={1200} wys={800} />
       </div>
       <dl class="obsluga">
         <div>
@@ -377,7 +378,7 @@ const ochrona = [
   <section class="sekcja" id="kup-czujke">
     <div class="owijka dwie dwie--szeroka-waska">
       <div class="kup">
-        <h2>Gdzie kupić czujkę</h2>
+        <h2>Gdzie kupić czujnik dymu i czadu</h2>
         <p class="wstep">
           U mnie. Napisz, ile masz pokoi i czym ogrzewasz, a dobiorę czujki do Twojego mieszkania – nie musisz
           porównywać modeli w sklepach.
