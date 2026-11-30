@@ -32,6 +32,10 @@ const obszar = (): Wezel[] => [
   ...firma.zasieg.wojewodztwa.map((w) => ({ '@type': 'AdministrativeArea', name: `województwo ${w}` })),
 ];
 
+/**
+ * Czujki są tu samymi ofertami, bez węzła Product. Google traktuje każdy Product jako opis produktu
+ * i wymaga w nim „offers”, „review” lub „aggregateRating” – a to jest cennik firmy, nie karta produktu.
+ */
 const cennikOfert = (): Wezel => ({
   '@type': 'OfferCatalog',
   name: 'Cennik',
@@ -39,13 +43,15 @@ const cennikOfert = (): Wezel => ({
     {
       '@type': 'Offer',
       name: 'Czujka dymu z baterią',
-      itemOffered: { '@type': 'Product', name: 'Autonomiczna czujka dymu', alternateName: 'Czujnik dymu' },
+      alternateName: 'Czujnik dymu',
+      description: 'Autonomiczna czujka dymu z baterią.',
       ...cenaOd(cennik.czujkaDymu),
     },
     {
       '@type': 'Offer',
       name: 'Czujka czadu z baterią',
-      itemOffered: { '@type': 'Product', name: 'Autonomiczna czujka tlenku węgla (czadu)', alternateName: 'Czujnik czadu' },
+      alternateName: 'Czujnik czadu',
+      description: 'Autonomiczna czujka tlenku węgla (czadu) z baterią.',
       ...cenaOd(cennik.czujkaCzadu),
     },
     {
